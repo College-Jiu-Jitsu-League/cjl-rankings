@@ -191,6 +191,108 @@
           }
         ]
       }
+    },
+    {
+      "id": "fall-2026",
+      "label": "Fall 2026",
+      "divisions": {
+        "combined": [
+          {
+            "school": "Harvard Combat Sports Club",
+            "points": 36,
+            "medalPts": 0
+          },
+          {
+            "school": "Columbia University BJJ",
+            "points": 27,
+            "medalPts": 0
+          },
+          {
+            "school": "UMass Boston Jiu-Jitsu Boo",
+            "points": 15,
+            "medalPts": 0
+          },
+          {
+            "school": "UMass Amherst BJJ",
+            "points": 12,
+            "medalPts": 0
+          },
+          {
+            "school": "Boston University BJJ",
+            "points": 8,
+            "medalPts": 0
+          },
+          {
+            "school": "Brown GAMMA",
+            "points": 6,
+            "medalPts": 0
+          },
+          {
+            "school": "UVM Brazilian Jiu Jitsu and MMA",
+            "points": 5,
+            "medalPts": 0
+          },
+          {
+            "school": "Clark University Grappling Club",
+            "points": 0,
+            "medalPts": 0
+          }
+        ],
+        "men": [
+          {
+            "school": "Harvard Combat Sports Club",
+            "points": 36,
+            "medalPts": 0
+          },
+          {
+            "school": "Columbia University BJJ",
+            "points": 15,
+            "medalPts": 0
+          },
+          {
+            "school": "UMass Boston Jiu-Jitsu Boo",
+            "points": 15,
+            "medalPts": 0
+          },
+          {
+            "school": "UMass Amherst BJJ",
+            "points": 12,
+            "medalPts": 0
+          },
+          {
+            "school": "Boston University BJJ",
+            "points": 8,
+            "medalPts": 0
+          },
+          {
+            "school": "Brown GAMMA",
+            "points": 6,
+            "medalPts": 0
+          },
+          {
+            "school": "UVM Brazilian Jiu Jitsu and MMA",
+            "points": 5,
+            "medalPts": 0
+          },
+          {
+            "school": "Clark University Grappling Club",
+            "points": 0,
+            "medalPts": 0
+          }
+        ],
+        "women": [
+          {
+            "school": "Columbia University BJJ",
+            "points": 12,
+            "medalPts": 0
+          },
+          {
+            "school": "UMass Boston Jiu-Jitsu Boo",
+            "points": 0,
+            "medalPts": 0
+          }
+        ]
+      }
     }
   ]
 }
